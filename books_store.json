@@ -1,0 +1,33 @@
+{
+  "9780451524935": {
+    "id": "9780451524935",
+    "isbn_13": "9780451524935",
+    "isbn_10": "0451524934",
+    "slug": "nineteen-eighty-four",
+    "title": "Nineteen Eighty-Four",
+    "subtitle": null,
+    "authors": [
+      "George Orwell"
+    ],
+    "description": "U.S.",
+    "cover_url": "https://covers.openlibrary.org/b/id/12054527-L.jpg",
+    "details": {
+      "publisher": "Signet Classics",
+      "publish_year": 1993,
+      "publish_date": "1993?",
+      "language": null,
+      "genres": [
+        "futurology",
+        "censorship",
+        "surveillance",
+        "rebels",
+        "sting operations"
+      ],
+      "page_count": 328,
+      "binding_type": null,
+      "cover_url": "https://covers.openlibrary.org/b/id/12054527-L.jpg",
+      "has_epub": true,
+      "has_pdf": false
+    }
+  }
+}
